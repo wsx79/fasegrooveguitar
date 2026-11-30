@@ -6,6 +6,8 @@ Tutte le modifiche importanti di **Fase Groove Guitar**.
 
 ## [Unreleased]
 
+- Lo swing segue l'unica tabella della famiglia (Jackin' 0.72, Afro 0.30, come in Fase Groove Drums).
+- Le chitarre Afro casuali non suonano mai un accordo sull'1 insieme alla cassa (lo faceva il 73%).
 - Tre nuovi groove Afro & Latin in fondo alla lista: Afro Pluck (note dell'accordo pizzicate intorno alla clave), Afro Palm 16ths (fondamentale stoppata col palmo a sedicesimi) e Afro Answer Lick (chank in levare con un lick che risponde a fine battuta 2). 46 groove.
 
 ## [0.12.0] — 2026-11-28

@@ -6,6 +6,8 @@ All notable changes to **Fase Groove Guitar**.
 
 ## [Unreleased]
 
+- Swing follows the family's one table (Jackin' 0.72, Afro 0.30, as in Fase Groove Drums).
+- Random Afro guitars never strike a chord on the one with the kick (73% did).
 - Three new Afro & Latin grooves at the end of the list: Afro Pluck (plucked chord tones around the clave), Afro Palm 16ths (palm-muted root in 16ths) and Afro Answer Lick (offbeat chanks with a lick answering at the end of bar 2). 46 grooves.
 
 ## [0.12.0] — 2026-11-28
