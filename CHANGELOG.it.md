@@ -8,7 +8,7 @@ Tutte le modifiche importanti di **Fase Groove Guitar**.
 
 - Le immagini del browser dei groove si ridisegnano quando il groove cambia e una volta al secondo (erano dieci); la vista velocity si ridisegna solo quando cambia qualcosa (erano trenta volte al secondo).
 - TEMPO è tradotto.
-- Accessibilità: pulsanti e manopole hanno un nome per i lettori di schermo (il loro tooltip o la didascalia) e i pulsanti si raggiungono di nuovo con Tab (un click lascia il focus dov'era, quindi la barra spaziatrice continua a fare play).
+- I pulsanti si raggiungono di nuovo con Tab (un click lascia il focus dov'era, quindi la barra spaziatrice continua a fare play).
 
 ## [0.14.0] — 2026-11-30
 
