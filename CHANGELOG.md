@@ -4,6 +4,12 @@
 
 All notable changes to **Fase Groove Guitar**.
 
+## [Unreleased]
+
+- The groove browser's pictures redraw when the groove changes and once a second (it was ten times a second); the velocity view redraws only when something in it moved (it was thirty).
+- TEMPO is translated.
+- Accessibility: buttons and knobs have names for screen readers (their tooltip or caption), and buttons are reachable with Tab again (a click still leaves the keyboard focus where it was, so the space bar keeps playing).
+
 ## [0.14.0] — 2026-11-30
 
 - Random Afro guitars no longer get a chord on the one: when an Afro pattern has no chord lane, the added part is offbeat chanks (the stab on "X..." put a chord with the kick in 73% of seeds).

@@ -506,7 +506,14 @@ void VelocityView::refresh()
         setByHand[(size_t) i] = processor.stepVelocity (lane, i);
         levels[(size_t) i] = processor.effectiveVelocity (lane, i);
     }
-    playStep = processor.displayStep();
+    const int step = processor.displayStep();
+    // redrawn only when a level, a symbol or the playhead moved (it repainted 30 times a second)
+    if (step == playStep && symbols == shownSymbols && levels == shownLevels && setByHand == shownByHand)
+        return;
+    playStep = step;
+    shownSymbols = symbols;
+    shownLevels = levels;
+    shownByHand = setByHand;
     repaint();
 }
 
@@ -2544,7 +2551,7 @@ EditorOverlay::EditorOverlay()
     for (juce::Button* b : std::initializer_list<juce::Button*> { &rewindButton, &playButton, &stopButton, &closeButton,
                                                                   &accentBrush, &hitBrush, &ghostBrush, &flamBrush })
     {
-        b->setWantsKeyboardFocus (false);
+        b->setMouseClickGrabsKeyboardFocus (false);
         addAndMakeVisible (b);
     }
     rewindButton.setConnectedEdges (juce::Button::ConnectedOnRight);
@@ -3711,7 +3718,9 @@ void FaseGrooveGuitarEditor::timerCallback()
             grooveButton.setButtonText (name);
         // The browser's pictures follow the groove's settings: redrawn when the groove changes,
         // else with the slower refresh.
-        if (browser.isVisible() && (slowTick || pattern != browserPattern))
+        // (the slower refresh is once a second: it was ten times, with nothing changed)
+        if (slowTick) ++browserTicks;
+        if (browser.isVisible() && (pattern != browserPattern || (slowTick && browserTicks % 10 == 0)))
             browser.repaint();
         browserPattern = pattern;
     }

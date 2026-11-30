@@ -130,6 +130,8 @@ private:
     juce::TextButton autoButton { "AUTO" }, autoAllButton { "ALL AUTO" };
     std::array<char, FaseGrooveGuitarProcessor::gridSteps> symbols {};
     std::array<int, FaseGrooveGuitarProcessor::gridSteps> levels {}, setByHand {};
+    std::array<char, FaseGrooveGuitarProcessor::gridSteps> shownSymbols {};   // what the last repaint showed
+    std::array<int, FaseGrooveGuitarProcessor::gridSteps> shownLevels {}, shownByHand {};
     int playStep = -1, hoverStep = -1;
     bool painting = false;
 };
@@ -592,7 +594,7 @@ private:
     int snapshotTicks = 0;
     int uiTicks = 0;
     // What the timer last showed (rebuilt only when it changes).
-    int shownKey = -1, shownScale = -1, shownLanguage = -1, browserPattern = -1;
+    int shownKey = -1, shownScale = -1, shownLanguage = -1, browserPattern = -1, browserTicks = 0;
     juce::String shownKeyText, shownNotes, shownLength;
 
 public:

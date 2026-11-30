@@ -324,3 +324,4 @@
         { "Sustain", "Sustain", "Sustain", "Sustain", "Sustain", "Sustain" },
         { "Palm mute", "Palm mute", "Palm mute", "Palm mute", "Palm Mute", "Palm mute" },
         { "Dead note", "Nota stoppata", "Nota muerta", "Note étouffée", "Dead Note", "Nota abafada" },
+        { "TEMPO", "TEMPO", "TEMPO", "TEMPO", "TEMPO", "ANDAMENTO" },
