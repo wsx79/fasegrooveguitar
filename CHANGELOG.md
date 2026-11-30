@@ -4,6 +4,11 @@
 
 All notable changes to **Fase Groove Guitar**.
 
+## [Unreleased]
+
+- Random Afro guitars no longer get a chord on the one: when an Afro pattern has no chord lane, the added part is offbeat chanks (the stab on "X..." put a chord with the kick in 73% of seeds).
+- The swing table has its Latin House value (0.25).
+
 ## [0.13.0] — 2026-11-30
 
 - Swing follows the family's one table (Jackin' 0.72, Afro 0.30, as in Fase Groove Drums).
