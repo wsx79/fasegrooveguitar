@@ -4,6 +4,10 @@
 
 All notable changes to **Fase Groove Guitar**.
 
+## [Unreleased]
+
+- Three new Afro & Latin grooves at the end of the list: Afro Pluck (plucked chord tones around the clave), Afro Palm 16ths (palm-muted root in 16ths) and Afro Answer Lick (offbeat chanks with a lick answering at the end of bar 2). 46 grooves.
+
 ## [0.12.0] — 2026-11-28
 
 - Notes ending in a host's count-in or pre-roll (before beat 0) get their note-off: they hung, and through MIDI out they held external instruments too.
