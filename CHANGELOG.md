@@ -4,7 +4,7 @@
 
 All notable changes to **Fase Groove Guitar**.
 
-## [Unreleased]
+## [0.13.0] — 2026-11-30
 
 - Swing follows the family's one table (Jackin' 0.72, Afro 0.30, as in Fase Groove Drums).
 - Random Afro guitars never strike a chord on the one with the kick (73% did).

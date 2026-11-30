@@ -4,7 +4,7 @@
 
 Tutte le modifiche importanti di **Fase Groove Guitar**.
 
-## [Unreleased]
+## [0.13.0] — 2026-11-30
 
 - Lo swing segue l'unica tabella della famiglia (Jackin' 0.72, Afro 0.30, come in Fase Groove Drums).
 - Le chitarre Afro casuali non suonano mai un accordo sull'1 insieme alla cassa (lo faceva il 73%).
