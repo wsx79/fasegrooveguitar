@@ -4,7 +4,7 @@
 
 Tutte le modifiche importanti di **Fase Groove Guitar**.
 
-## [Unreleased]
+## [0.14.0] — 2026-11-30
 
 - Le chitarre Afro casuali non ricevono più un accordo sull'1: quando un pattern Afro non ha corsie di accordi, la parte aggiunta sono chank in levare (lo stab su "X..." metteva un accordo insieme alla cassa nel 73% dei seed).
 - La tabella dello swing ha il suo valore Latin House (0.25).
