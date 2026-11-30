@@ -4,7 +4,7 @@
 
 Tutte le modifiche importanti di **Fase Groove Guitar**.
 
-## [Unreleased]
+## [0.15.0] — 2026-11-30
 
 - Le immagini del browser dei groove si ridisegnano quando il groove cambia e una volta al secondo (erano dieci); la vista velocity si ridisegna solo quando cambia qualcosa (erano trenta volte al secondo).
 - TEMPO è tradotto.

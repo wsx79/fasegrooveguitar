@@ -4,7 +4,7 @@
 
 All notable changes to **Fase Groove Guitar**.
 
-## [Unreleased]
+## [0.15.0] — 2026-11-30
 
 - The groove browser's pictures redraw when the groove changes and once a second (it was ten times a second); the velocity view redraws only when something in it moved (it was thirty).
 - TEMPO is translated.
