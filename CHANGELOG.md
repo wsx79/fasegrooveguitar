@@ -4,7 +4,7 @@
 
 All notable changes to **Fase Groove Guitar**.
 
-## [Unreleased]
+## [0.16.0] — 2026-12-04
 
 - Accessibility: buttons and knobs have names for screen readers (their tooltip or caption), from the shared module.
 
