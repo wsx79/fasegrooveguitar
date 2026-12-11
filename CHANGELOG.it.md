@@ -4,7 +4,7 @@
 
 Tutte le modifiche importanti di **Fase Groove Guitar**.
 
-## [Unreleased]
+## [0.17.0] — 2026-12-11
 
 - Il build-up suona al livello della sezione con un leggero crescendo (partiva da 0,65, la sezione da 0,95): un lift abbassa l'energia, mai il volume.
 
