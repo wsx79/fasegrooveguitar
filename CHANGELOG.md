@@ -4,6 +4,10 @@
 
 All notable changes to **Fase Groove Guitar**.
 
+## [Unreleased]
+
+- A build-up plays at the section's level with a slight crescendo (it started at 0.65, the section at 0.95): a lift lowers the energy, never the level.
+
 ## [0.16.0] — 2026-12-04
 
 - Accessibility: buttons and knobs have names for screen readers (their tooltip or caption), from the shared module.
