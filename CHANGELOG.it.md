@@ -4,6 +4,10 @@
 
 Tutte le modifiche importanti di **Fase Groove Guitar**.
 
+## [0.19.0] — 2026-12-17
+
+- Windows scrive gli stessi pattern di macOS e Linux: battuta e passo di un lick erano estratti in un'unica espressione, in un ordine che il C++ lascia aperto, e la build Windows li metteva altrove.
+
 ## [0.18.0] — 2026-12-17
 
 - JUCE 8.0.18-security: protezione contro file audio e immagini malformati, input non validi da host VST3, AU e altri, voci ZIP attraverso link simbolici, JSON, XML e stati salvati annidati troppo a fondo, overflow con stringhe e buffer molto grandi.
