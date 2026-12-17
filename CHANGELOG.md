@@ -4,6 +4,10 @@
 
 All notable changes to **Fase Groove Guitar**.
 
+## [0.18.0] — 2026-12-17
+
+- JUCE 8.0.18-security: protection against malformed audio and image files, invalid input from VST3, AU and other hosts, ZIP entries through symbolic links, deeply nested JSON, XML and saved state, and overflows with very large strings and buffers.
+
 ## [0.17.0] — 2026-12-11
 
 - A build-up plays at the section's level with a slight crescendo (it started at 0.65, the section at 0.95): a lift lowers the energy, never the level.
