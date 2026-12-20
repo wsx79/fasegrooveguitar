@@ -4,6 +4,10 @@
 
 Tutte le modifiche importanti di **Fase Groove Guitar**.
 
+## [Non ancora rilasciato]
+
+- Il generatore di groove conosce tre righe di genere in più, fuori dal browser (le usa Fase Groove Arranger): Latin House (chank e arpeggi a montuno), Techno (stab radi in levare, arpeggio ipnotico in sedicesimi) ed Electro House (stab sincopati e power chord); sezioni e fill seguono Afro e Dance Stabs. Il browser e tutti i groove esistenti restano come prima.
+
 ## [0.19.0] — 2026-12-17
 
 - Windows scrive gli stessi pattern di macOS e Linux: battuta e passo di un lick erano estratti in un'unica espressione, in un ordine che il C++ lascia aperto, e la build Windows li metteva altrove.

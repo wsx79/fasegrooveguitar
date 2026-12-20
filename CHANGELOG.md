@@ -4,6 +4,10 @@
 
 All notable changes to **Fase Groove Guitar**.
 
+## [Unreleased]
+
+- The groove generator knows three more genre rows, outside the browser (used by Fase Groove Arranger): Latin House (montuno chanks and picking), Techno (sparse offbeat stabs, a hypnotic 16th arp) and Electro House (syncopated stabs and power hits); their sections and fills follow Afro and Dance Stabs. The browser and every existing groove stay as they were.
+
 ## [0.19.0] — 2026-12-17
 
 - Windows writes the same patterns as macOS and Linux: a lick's bar and step were drawn in one expression, in an order C++ leaves open, and the Windows build placed them elsewhere.
