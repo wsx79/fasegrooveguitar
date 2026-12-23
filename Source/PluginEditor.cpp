@@ -925,8 +925,9 @@ SongOverlay::SongOverlay (FaseGrooveGuitarProcessor& p) : processor (p)
     sectionsTile.createFiles = [this]
     {
         juce::StringArray files;
+        const auto when = juce::Time::getCurrentTime();   // one drag, one date
         for (int i = 0; i < FaseGrooveGuitarProcessor::numSongParts; ++i)
-            if (const auto file = processor.writeSongSectionClip (i, clipPart()); file.existsAsFile())
+            if (const auto file = processor.writeSongSectionClip (i, clipPart(), when); file.existsAsFile())
                 files.add (file.getFullPathName());
         return files;
     };
@@ -1195,7 +1196,7 @@ void SongOverlay::saveSong()
         auto file = fc.getResult();
         if (safe == nullptr || file == juce::File())
             return;
-        file = file.withFileExtension ("mid");
+        file = FaseGroove::FileStamp::add (file.withFileExtension ("mid"));
         FaseGrooveGuitarProcessor::writeMidiFileSafely (safe->processor.createMidiClip (FaseGrooveGuitarProcessor::songArrangement, part), file);
     });
 }
@@ -4013,7 +4014,8 @@ void FaseGrooveGuitarEditor::showAudioExportMenu()
         {
             if (safe == nullptr || fc.getResult() == juce::File())
                 return;
-            const auto target = stems ? fc.getResult() : fc.getResult().withFileExtension ("wav");
+            const auto target = stems ? FaseGroove::FileStamp::addToFolder (fc.getResult())
+                                      : FaseGroove::FileStamp::add (fc.getResult().withFileExtension ("wav"));
             const auto files = safe->processor.writeAudio (mode, bars, target);
             safe->showMessage (files.isEmpty() ? tr ("Could not write") + " " + target.getFileName()
                                                : tr ("Saved") + ": " + (stems ? juce::String (files.size()) + " WAV" : target.getFileName()));
@@ -4068,7 +4070,7 @@ void FaseGrooveGuitarEditor::saveMidiFile()
         auto file = fc.getResult();
         if (file == juce::File())
             return;
-        file = file.withFileExtension ("mid");
+        file = FaseGroove::FileStamp::add (file.withFileExtension ("mid"));
         FaseGrooveGuitarProcessor::writeMidiFileSafely (safe->processor.createMidiClip (bars, part), file);
     });
 }

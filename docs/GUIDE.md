@@ -2,7 +2,7 @@
 
 *🇮🇹 [Guida in italiano](GUIDA.md)*
 
-This guide covers [v0.19.0](https://github.com/wsx79/fasegrooveguitar/releases/tag/v0.19.0). The existing controls and their positions are retained; shared buttons, menus and colours have a common style.
+This guide covers [v0.20.0](https://github.com/wsx79/fasegrooveguitar/releases/tag/v0.20.0). The existing controls and their positions are retained; shared buttons, menus and colours have a common style.
 
 **Arranger presets:** the style menu now includes thirteen `Arranger: …` entries coordinated with Fase Groove Arranger 0.4.7. Choose the same genre in Piano, Drums and Guitar and use LINK for key, tempo and transport. Jackin follows the requested funky/disco direction, with chopped hooks, articulated bass and percussive guitar. Earlier presets remain available and saved projects retain their settings; DAW levels and effects still contribute to the final mix.
 
@@ -152,6 +152,9 @@ shows the notes it plays over the chord now.
   track, or one track per row. **Clip length:** the full loop (until groove, chords, fills and
   variations come round), 1–16 bars, or the whole song.
 - **SAVE .MID...**, **SAVE .WAV...** (the guide sound: a seamless loop, the whole song, or stems).
+- **Date and time:** every file you save or export has them in its name, for example
+  `Guitar Groove 124bpm 8 bars 2026-12-23_18-05-42.mid`. If you leave them out in the save window, the
+  plug-in adds them. The files of one export share the same date.
 - **IMPORT...** (or drop a `.mid` on the window): a MIDI file (a guitar part, chords, a piano riff):
   its rhythm into the grid, each hit in the row it sounds like (a strum, a stab, octaves, one
   note...), and the chords of its first four bars into the chord slots.
